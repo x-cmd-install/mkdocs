@@ -7,7 +7,7 @@ about:
   latestVersion: "1.6.1"
   latestRelease: "1.6.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:15:13Z
+  collectedAt: 2026-12-04T01:59:19Z
 timeline:
   created: 2014-01-11
   lastCommit: 2025-10-20
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2024-08-30
   lastPrerelease: 
 popularity:
-  star: 22585
+  star: 22588
   watcher: 222
   fork: 2672
   release: 15
@@ -30,7 +30,7 @@ language:
 totalBytes: 873062
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 2
@@ -54,7 +54,7 @@ recent:
     openIssue: 2
     commit: 0
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 15
@@ -62,7 +62,7 @@ recent:
     openIssue: 4
     commit: 0
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 0
     openPR: 38
@@ -70,7 +70,7 @@ recent:
     openIssue: 15
     commit: 0
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 4
     openPR: 44
@@ -86,7 +86,7 @@ total:
   commit: 2118
 ---
 path: /home/runner/.x-repo/github.com/mkdocs/mkdocs
-collectedAt: 2026-12-03T00:15:18Z
+collectedAt: 2026-12-04T01:59:21Z
 loc:
   Python:
     code: 15882
