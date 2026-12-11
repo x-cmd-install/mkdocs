@@ -1,25 +1,3 @@
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: mkdocs
-  binname: mkdocs
-  visiblename: mkdocs
-  version: 1.6.1
-  origversion: 1.6.1-3
-  status: newest
-  summary: Project documentation with Markdown
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: mkdocs
-  binname: mkdocs
-  visiblename: mkdocs
-  version: 1.6.1
-  origversion: 1.6.1-3
-  status: newest
-  summary: Project documentation with Markdown
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_19
   subrepo: community
   srcname: mkdocs
@@ -164,6 +142,32 @@
   licenses:
     - BSD-2-Clause
 - repo: alpine_3_24
+  subrepo: community
+  srcname: mkdocs
+  binname: mkdocs-pyc
+  visiblename: mkdocs-pyc
+  version: 1.6.1
+  origversion: 1.6.1-r1
+  status: newest
+  summary: Precompiled Python bytecode for mkdocs
+  maintainers:
+    - markand@malikania.fr
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mkdocs
+  binname: mkdocs
+  visiblename: mkdocs
+  version: 1.6.1
+  origversion: 1.6.1-r1
+  status: newest
+  summary: Project documentation with Markdown
+  maintainers:
+    - markand@malikania.fr
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
   subrepo: community
   srcname: mkdocs
   binname: mkdocs-pyc
@@ -383,6 +387,28 @@
   summary: Project documentation with Markdown
   licenses:
     - BSD-2-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: mkdocs
+  binname: mkdocs
+  visiblename: mkdocs
+  version: 1.6.1
+  origversion: 1.6.1-3
+  status: newest
+  summary: Project documentation with Markdown
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: mkdocs
+  binname: mkdocs
+  visiblename: mkdocs
+  version: 1.6.1
+  origversion: 1.6.1-3
+  status: newest
+  summary: Project documentation with Markdown
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_24_05
   srcname: mkdocs
   visiblename: mkdocs
@@ -438,7 +464,7 @@
     - rk@simple-is-better.org
   licenses:
     - BSD-2-Clause
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: mkdocs
   visiblename: mkdocs
   version: 1.6.1
@@ -449,15 +475,15 @@
     - rk@simple-is-better.org
   licenses:
     - BSD-2-Clause
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: mkdocs
-  binname: mkdocs
   visiblename: mkdocs
   version: 1.6.1
-  origversion: 1.6.1-3
+  origversion: null
   status: newest
-  summary: Project documentation with Markdown
+  summary: Project documentation with Markdown / static website generator
+  maintainers:
+    - rk@simple-is-better.org
   licenses:
     - BSD-2-Clause
 - repo: solus
