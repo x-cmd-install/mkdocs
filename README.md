@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,618 · **Forks**: 2,683 · **Open issues**: 2,124 · **Contributors**: 238
+- **Stars**: 22,618 · **Forks**: 2,686 · **Open issues**: 2,124 · **Contributors**: 238
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 11 | 1 | 4 | 0 |
-| 360d | 2025-12-28 | 0 | 0 | 37 | 6 | 14 | 0 |
-| last720d | 2025-01-02 | 0 | 4 | 43 | 39 | 57 | 4 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 11 | 1 | 4 | 0 |
+| 360d | 2025-12-29 | 0 | 0 | 37 | 6 | 14 | 0 |
+| last720d | 2025-01-03 | 0 | 4 | 43 | 39 | 57 | 4 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mkdocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:38Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:30Z._
