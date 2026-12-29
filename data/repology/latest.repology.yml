@@ -186,7 +186,7 @@
   binname: mkdocs
   visiblename: mkdocs
   version: 1.6.1
-  origversion: 1.6.1-r1
+  origversion: 1.6.1-r2
   status: newest
   summary: Project documentation with Markdown
   maintainers:
@@ -199,7 +199,7 @@
   binname: mkdocs-pyc
   visiblename: mkdocs-pyc
   version: 1.6.1
-  origversion: 1.6.1-r1
+  origversion: 1.6.1-r2
   status: newest
   summary: Precompiled Python bytecode for mkdocs
   maintainers:
@@ -272,20 +272,6 @@
   categories:
     - app-text
 - repo: fedora_41
-  subrepo: release
-  srcname: mkdocs
-  binnames:
-    - mkdocs
-  visiblename: mkdocs
-  version: 1.6.0
-  origversion: 1.6.0-3.fc41
-  status: legacy
-  summary: Python tool to create HTML documentation from markdown sources
-  licenses:
-    - BSD-2-Clause AND OFL-1.1-RFN AND Apache-2.0 AND OFL-1.1 AND MIT AND (MIT OR GPL-2.0-only) AND MPL-1.1
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: mkdocs
   binnames:
@@ -294,6 +280,20 @@
   version: 1.6.1
   origversion: 1.6.1-2.fc41
   status: newest
+  summary: Python tool to create HTML documentation from markdown sources
+  licenses:
+    - BSD-2-Clause AND OFL-1.1-RFN AND Apache-2.0 AND OFL-1.1 AND MIT AND (MIT OR GPL-2.0-only) AND MPL-1.1
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: mkdocs
+  binnames:
+    - mkdocs
+  visiblename: mkdocs
+  version: 1.6.0
+  origversion: 1.6.0-3.fc41
+  status: legacy
   summary: Python tool to create HTML documentation from markdown sources
   licenses:
     - BSD-2-Clause AND OFL-1.1-RFN AND Apache-2.0 AND OFL-1.1 AND MIT AND (MIT OR GPL-2.0-only) AND MPL-1.1
